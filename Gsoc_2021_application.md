@@ -12,7 +12,7 @@
 
 - [The Project](#the-project)
   - [Problem & Motivation](#problem--motivation)
-  - [Theory ](#theory)
+  - [Theory ](#Theory)
     - [Bareiss Algorithm](#Bareiss-Algorithm)
     - [Sparse Fraction-Free Algorithm](#Sparse-Fraction-Free-Algorithm)
     - [Dense v/s Sparse](#Dense-v/s-Sparse-Representation)
@@ -93,6 +93,7 @@ List of things I intend to implement/improve
 - Implement Cholesky and QR decomposition
 - Figure out methods that are faster for DomainMatrix and transport those methods to Matrix module to improve speed of computation.
 - Improve Documentation of `DomainMatrix`, `DDM` class and `Domains`
+### Theory
 
 #### Bareiss Algorithm[1]
 Given a matrix of integers, we wish to compute the determinant using a method
