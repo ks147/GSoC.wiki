@@ -1,5 +1,4 @@
-## Title
-Improving DomainMatrix class and Matrices module
+## Improving DomainMatrix class and Matrices module
 
 ## Table of Contents
 - [About Me](#about-me)
