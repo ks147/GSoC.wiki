@@ -11,13 +11,13 @@
   - [Issues](#issues)
 
 - [The Project](#the-project)
-  - [Problem & Motivation](#problem--motivation)
-  - [Theory ](#Theory)
-    - [Bareiss Algorithm](#Bareiss-Algorithm)
-    - [Sparse Fraction-Free Algorithm](#Sparse-Fraction-Free-Algorithm)
-    - [Dense v/s Sparse](#Dense-v/s-Sparse-Representation)
-    - [Cholesky Decomposition](#Cholesky-Decomposition)
-    - [QR Decomposition](#QR-Decomposition)
+  - [Problem and Motivation](#problem-and-motivation)
+  - [Theory ](#theory)
+    - [Bareiss Algorithm](#bareiss-algorithm1)
+    - [Sparse Fraction-Free Algorithm](#sparse-fraction-free-algorithm2)
+    - [Dense v/s Sparse](#dense-vs-sparse-representation)
+    - [Cholesky Decomposition](#cholesky-decomposition4)
+    - [QR Decomposition](#qR-decomposition5)
 
 - [Timeline](#timeline)
 
