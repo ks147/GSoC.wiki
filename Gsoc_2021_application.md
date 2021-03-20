@@ -87,6 +87,7 @@ List of things I intend to implement/improve
   - `DomainMatrix.diag()`, which returns diagonal elements of a matrix
   - `DomainMatrix.upper_triangular()` and `DomainMatrix.lower_triangular()` which returns the upper and lower triangular part of a Matrix
   - `DomainMatrix.permute()`, which returns a permutation of rows/columns of the given input matrix
+  - `DomainMatrix.transpose()`, returns the transpose of a matrix.
   
 - Implement Bareiss algorithm for `DomainMatrix.det`
 - Implement Sparse Fraction Free algorithm
@@ -215,21 +216,21 @@ I will use this time to learn more about Sympy's DomainMatrix and Domain classes
 
 ### Week 1,2,3 (June 7 - June 27)
 I will implement the following
-- `DomainMatrix.__getitem__` and some other important functions like `DomainMatrix.diag()`, `DomainMatrix.upper_triangular()`, `DomainMatrix.lower_triangular()`.
+- `DomainMatrix.__getitem__` and some other important functions like `DomainMatrix.diag()`, `DomainMatrix.upper_triangular()`, `DomainMatrix.lower_triangular()`
+  `DomainMatrix.transpose()`.
 - Figure out and implement a criteria for assigning Sparse or Dense representation to a Matrix
-- Bareiss fraction free algorithm for getting determinant
-### Week 4,5 (June 28 - July 11)
+
+### Week 4,5,6 (June 28 - July 18)
+- Bareiss Fraction Free algorithm
 - Sparse Fraction Free algorithm
 
-### Week 6,7 (July 11 - July 25)
+### Week 7,8 (July 19 - July 25)
 - Implement QR decomposition and optimization for Hessenberg Matrices
 - Implement Cholesky Decomposition
 
-### Week 8, 9 (July 26 - August 8)
+### Week 9,10 (July 26 - August 15)
 - Improve the Documentation for `DomainMatrix` class,`DDM` class and `Domains` 
-
-### Week 10 (August 8 - August 15)
-- Buffer week
+- Buffer week 
 
 ## References 
 - [FRACTION-FREE METHODS FOR DETERMINANTS, Deanna Richelle Leggett][1]
