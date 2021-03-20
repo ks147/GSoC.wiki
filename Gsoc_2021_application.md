@@ -60,6 +60,7 @@ Page](https://github.com/ks147) has details about all the projects I've taken up
 
 ### Pull Requests
 - Merged
+  - [#20992](https://github.com/sympy/sympy/pull/20992) Added Documentation to DomainMatrix class
   - [#21015](https://github.com/sympy/sympy/pull/21015) Added function zeros to DomainMatrix class
   - [#20922](https://github.com/sympy/sympy/pull/20922) Implemented function returning Wilkinson Matrix
   - [#20911](https://github.com/sympy/sympy/pull/20911) Implemented function returning upper and lower triangular part of a matrix 
@@ -68,7 +69,7 @@ Page](https://github.com/ks147) has details about all the projects I've taken up
   - [#20651](https://github.com/sympy/sympy/pull/20651) Implemented Matrix Student's t-distribution
   - [#20607](https://github.com/sympy/sympy/pull/20607) Implemented Logit Normal distribution
 - Open
-  - [#20992](https://github.com/sympy/sympy/pull/20992) Added Documentation to DomainMatrix Class
+  - [#21106](https://github.com/sympy/sympy/pull/21106) Added function ones to DomainMatrix,DDM and SDM class 
   - [#21060](https://github.com/sympy/sympy/pull/21060) Improving `Matrix.LUdecomposition()` using `DomainMatrix.lu()` 
 
 
