@@ -135,7 +135,7 @@ suppose that for a matrix X, X = P J P^-1, where J is the Jordan Form of X.
 ![Mat_exp](./images/Mat_exp.png)
 
 ## Timeline
-I can easily give 7-8 hours to work on Sympy everyday throughout the summer. I will be free throughout May - August. I'll also continue to contribute throughout the month of April as I have several ideas for new PRs and some pending PRs I want to improve and helpfully get merged.
+I can easily give 7-8 hours to work on Sympy everyday throughout the summer. I will be free throughout May - August. I'll also continue to contribute throughout the month of April as I have several ideas for new PRs and some pending PRs I want to improve and hopefully get merged.
 
 ### Community Bonding
 I will use this time to learn more about Sympy's DomainMatrix and Domain classes and also try and figure out which all functions in `Matrix` module could benefit from using `DomainMatrix`.
