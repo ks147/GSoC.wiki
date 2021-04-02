@@ -39,10 +39,10 @@ Heading | Details
 
 
 ### Personal Background
-I am Kartik Sethi, currently enrolled in a four-year B.Tech program at Indian Institute of Technology, Guwahati. I am majoring in Mathematics and Computing. I have prior experience as a SDE intern at IBM and also as a quantative researcher in a startup. I am currently in my 8th semester of college, I have an extensive math background as a result of my degree and have taken the following courses in recent times. 
+I am Kartik Sethi, currently enrolled in a four-year B.Tech program at the Indian Institute of Technology, Guwahati. I am majoring in Mathematics and Computing. I have prior experience as an SDE intern at IBM and as a quantitative researcher in a startup. I am currently in my 8th semester of college; I have an extensive math background due to my degree and have taken the following courses in recent times.
 
 - [Matrix Computations](https://github.com/ks147/MA423_Matrix_Computations)
-- Abstract Algebra (Covering Domains, Rings, Fields etc.)
+- Abstract Algebra (Covering Domains, Rings, Fields, etc.)
 - Real and Complex Analysis
 - [Numerical Analysis of ODEs and PDEs](https://github.com/ks147/MA322_Scientific-Computing)
 
@@ -86,7 +86,7 @@ The aim is to improve the DomainMatrix class and use the functionality of Domain
 
 List of things I intend to implement/improve
 - Add `DomainMatrix.__getitem__` for slicing and element access
-  using this function add other utilities like:
+  using this function, add other utilities like:
   - `DomainMatrix.diag()`, which returns diagonal elements of a matrix
   - `DomainMatrix.upper_triangular()` and `DomainMatrix.lower_triangular()` which returns the upper and lower triangular part of a Matrix
   - `DomainMatrix.permute()`, which returns a permutation of rows/columns of the given input matrix
@@ -97,29 +97,29 @@ List of things I intend to implement/improve
 - Add a mechanism for deciding between dense and sparse representation.
 - Implement Jordan Normal Form for DomainMatrix class
 - Improve Matrix Exponential using Jordan Normal form of DomainMatrix class
-- Figure out methods that are faster for DomainMatrix and transport those methods to Matrix module to improve speed of computation.
-- Improve Documentation of `DomainMatrix`, `DDM` class and `Domains`
+- Figure out methods that are faster for DomainMatrix and transport those methods to the Matrix module to improve the speed of computation.
+- Improve Documentation of `DomainMatrix`, `DDM` class, and `Domains`
 ### Theory
 
 #### Bareiss Algorithm[1]
 Given a matrix of integers, we wish to compute the determinant using a method
-that does not introduce fractions. This fraction-free algorithms make perfect sense for a symbolic math library where we usually want to avoid working with floats. Fraction-free algorithms like Bareiss ensure that any divisions that occour during computation are exact.
+that does not introduce fractions. This fraction-free algorithm makes perfect sense for a symbolic math library where we usually want to avoid working with floats. Fraction-free algorithms like Bareiss ensure that any divisions that occur during computation are exact.
 
 The algorithm is given by
 
 ![Bareiss Algo](./images/Bareiss_algo.png)
 
 #### Sparse Fraction Free Algorithm[2][3]
-The algorithm is a fraction-free Gaussian elimination for Sparse Matrices. It is essentially modified Bareiss' algorithm for sparse matrices.
+The algorithm is a fraction-free Gaussian elimination for Sparse Matrices. It is essentially modified Bareiss's algorithm for sparse matrices.
 
 ![SFF_1](./images/SFF_1.png)
 ![SFF_2](./images/SFF_2.png) 
 
 #### Dense v/s Sparse Representation
-Some of the matrix algorithms scale very poorly for large matrices, with time complexity ~ O(n^3). There is a way to speed up the calculation if we know the matrix is sparse i.e. most of the entries are 0. There is no fixed criteria for a matrix to be classified as sparse but usually when the number of non-zero entries is ~ O(m + n), where m is number of columns and n = number of rows.
+Some of the matrix algorithms scale very poorly for large matrices, with time complexity ~ O(n^3). There is a way to speed up the calculation if we know the matrix is sparse i.e., most of the entries are 0. There is no fixed criteria for a matrix to be classified as sparse, but usually when the number of non-zero entries is ~ O(m + n), where m is the number of columns and n = the number of rows.
 
 #### Jordan Normal Form
-In general a matrix T can be decomposed as J = P^-1 T P, where P is an invertible matrix and J is a block diagonal matrix.
+A matrix T can be decomposed as J = P^-1 T P, where P is an invertible matrix and J is a block diagonal matrix.
 
 ![JCF_1](./images/JCF_1.png)
 
@@ -131,14 +131,14 @@ The general algorithm for getting this decomposition of a matrix is given by
 #### Matrix exponential
 We can calculate the matrix exponential in many different ways. One of the ways to do so is using the Jordan Normal Form.
 
-suppose that for a matrix X, X = P J P^-1, where J is the Jordan Form of X.
+Suppose that for a matrix X, X = P J P^-1, J is the Jordan Form of X.
 ![Mat_exp](./images/Mat_exp.png)
 
 ## Timeline
 I can easily give 7-8 hours to work on Sympy everyday throughout the summer. I will be free throughout May - August. I'll also continue to contribute throughout the month of April as I have several ideas for new PRs and some pending PRs I want to improve and hopefully get merged.
 
 ### Community Bonding
-I will use this time to learn more about Sympy's DomainMatrix and Domain classes and also try and figure out which all functions in `Matrix` module could benefit from using `DomainMatrix`.
+I will use this time to learn more about Sympy's DomainMatrix and Domain classes and also try and figure out which all functions in the `Matrix` module could benefit from using `DomainMatrix`.
 
 ### Week 1,2,3 (June 7 - June 27)
 I will implement the following
@@ -156,12 +156,13 @@ I will implement the following
 - Improve Matrix exponential using Jordan Normal form of DomainMatrix class
 
 ### Week 10 (August 9 - August 15)
+- Improve the Documentation for `DomainMatrix` class,` DDM` class, and `Domains` 
 - Buffer week 
 
 ## References 
 - [FRACTION-FREE METHODS FOR DETERMINANTS, Deanna Richelle Leggett][1]
 - [Sparse Fraction Free Algorithm pull request][2]
-- [Fraction free Guassian elimination for Sparse Matrices][3]
+- [Fraction free Gaussian elimination for Sparse Matrices][3]
 - Undergraduate texts in mathematics) Sheldon Axler - Linear Algebra Done Right-Springer (1997) p183-187
 - [https://math.stackexchange.com/questions/2322755/jordan-form-step-by-step-general-algorithm][4]
 
