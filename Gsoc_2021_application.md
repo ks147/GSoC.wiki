@@ -39,19 +39,21 @@ Heading | Details
 
 
 ### Personal Background
-I am Kartik Sethi, currently enrolled in a four-year B.Tech program at Indian Institute of Technology, Guwahati. I am majoring in Mathematics and Computing. I have prior experience as a SDE intern at IBM and also as a quantative researcher in a startup. I am currently in my 8th semester of college, I have an extensive math background as a result of my degree and have taken the following courses in recent times.
+I am Kartik Sethi, currently enrolled in a four-year B.Tech program at Indian Institute of Technology, Guwahati. I am majoring in Mathematics and Computing. I have prior experience as a SDE intern at IBM and also as a quantative researcher in a startup. I am currently in my 8th semester of college, I have an extensive math background as a result of my degree and have taken the following courses in recent times. 
 
 - [Matrix Computations](https://github.com/ks147/MA423_Matrix_Computations)
 - Abstract Algebra (Covering Domains, Rings, Fields etc.)
 - Real and Complex Analysis
 - [Numerical Analysis of ODEs and PDEs](https://github.com/ks147/MA322_Scientific-Computing)
 
+I also have prior experience as a Software development intern at IBM and a quantative research intern at FermiQuant. I have been drawn to open source communities and open-source softwares for a while now and really wanted to make a meaningful contribution to the world of open-source. I have a unique background in mathematics and numerical computing, as result of which I feel I can make valuable contributions to Sympy
 
 ### Programming Skills
 * I work on _Ubuntu 20.04.2.0 LTS (Focal Fossa)_. I prefer _PyCharm_ as my
 text editor for working on Python projects. 
-* I have been programming for about 5 years. I am proficient in _C/C++_ and _Python_. My [GitHub
+* I have been programming for about 5 years. I am proficient in _C/C++_, _Python_, _R_ and _Matlab_. My [GitHub
 Page](https://github.com/ks147) has details about all the projects I've taken up.
+
 
 <p>&nbsp;</p>
 
@@ -59,6 +61,7 @@ Page](https://github.com/ks147) has details about all the projects I've taken up
 
 ### Pull Requests
 - Merged
+  - [#21146](https://github.com/sympy/sympy/pull/21146) Allows internal representation of DomainMatrix to be both sparse and dense
   - [#20992](https://github.com/sympy/sympy/pull/20992) Added Documentation to DomainMatrix class
   - [#21015](https://github.com/sympy/sympy/pull/21015) Added function zeros to DomainMatrix class
   - [#20922](https://github.com/sympy/sympy/pull/20922) Implemented function returning Wilkinson Matrix
@@ -69,7 +72,6 @@ Page](https://github.com/ks147) has details about all the projects I've taken up
   - [#20607](https://github.com/sympy/sympy/pull/20607) Implemented Logit Normal distribution
 - Open
   - [#21163](https://github.com/sympy/sympy/pull/21163) Added Documentation for SDM class
-  - [@21146](https://github.com/sympy/sympy/pull/21146) Allows internal representation of DomainMatrix to be both sparse and dense
   - [#21106](https://github.com/sympy/sympy/pull/21106) Added function ones to DomainMatrix,DDM and SDM class 
   - [#21060](https://github.com/sympy/sympy/pull/21060) Improving `Matrix.LUdecomposition()` using `DomainMatrix.lu()` 
 
@@ -133,7 +135,8 @@ suppose that for a matrix X, X = P J P^-1, where J is the Jordan Form of X.
 ![Mat_exp](./images/Mat_exp.png)
 
 ## Timeline
-I can easily give 7-8 hours to work on Sympy everyday throughout the summer. I will be mostly free throughout May - August. I'll also continue to contribute throughout the month of April as I have several ideas for new PRs and some pending PRs I want to improve and helpfully get merged.
+I can easily give 7-8 hours to work on Sympy everyday throughout the summer. I will be free throughout May - August. I'll also continue to contribute throughout the month of April as I have several ideas for new PRs and some pending PRs I want to improve and helpfully get merged.
+
 ### Community Bonding
 I will use this time to learn more about Sympy's DomainMatrix and Domain classes and also try and figure out which all functions in `Matrix` module could benefit from using `DomainMatrix`.
 
@@ -153,7 +156,6 @@ I will implement the following
 - Improve Matrix exponential using Jordan Normal form of DomainMatrix class
 
 ### Week 10 (August 9 - August 15)
-- Improve the Documentation for `DomainMatrix` class,`DDM` class and `Domains` 
 - Buffer week 
 
 ## References 
@@ -161,7 +163,7 @@ I will implement the following
 - [Sparse Fraction Free Algorithm pull request][2]
 - [Fraction free Guassian elimination for Sparse Matrices][3]
 - Undergraduate texts in mathematics) Sheldon Axler - Linear Algebra Done Right-Springer (1997) p183-187
-- [https://math.stackexchange.com/questions/2322755/jordan-form-step-by-step-general-algorithm][8]
+- [https://math.stackexchange.com/questions/2322755/jordan-form-step-by-step-general-algorithm][4]
 
 [1]: https://aquila.usm.edu/cgi/viewcontent.cgi?article=1001&context=masters_theses
 [2]: https://github.com/sympy/sympy/pull/9133
