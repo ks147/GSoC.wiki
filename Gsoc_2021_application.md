@@ -30,7 +30,7 @@ Heading | Details
 --------|--------
 **Name**                  |   Kartik Sethi
 **University**            |   [Indian Institute of Technology, Guwahati](http://www.iitg.ac.in/)
-**Email**                 |   Kartiks31416@gmail.com
+**Email**                 |   kartiks31416@gmail.com
 **GitHub/Gitter**     |   [Kartik Sethi](https://github.com/ks147)
 **LinkedIn**              |   [Kartik Sethi](https://www.linkedin.com/in/kartik-sethi-iit-guwahati/)
 **Timezone**              |   IST (UTC+5:30)
@@ -46,7 +46,7 @@ I am Kartik Sethi, currently enrolled in a four-year B.Tech program at the India
 - Real and Complex Analysis
 - [Numerical Analysis of ODEs and PDEs](https://github.com/ks147/MA322_Scientific-Computing)
 
-I also have prior experience as a Software development intern at IBM and a quantative research intern at FermiQuant. I have been drawn to open source communities and open-source softwares for a while now and really wanted to make a meaningful contribution to the world of open-source. I have a unique background in mathematics and numerical computing, as result of which I feel I can make valuable contributions to Sympy
+I have been drawn to open source communities and open-source softwares for a while now and really wanted to make a meaningful contribution to the world of open-source. I have a unique background in mathematics and numerical computing, as result of which I feel I can make valuable contributions to Sympy
 
 ### Programming Skills
 * I work on _Ubuntu 20.04.2.0 LTS (Focal Fossa)_. I prefer _PyCharm_ as my
@@ -79,6 +79,7 @@ Page](https://github.com/ks147) has details about all the projects I've taken up
 ### Issues
 - [#20961](https://github.com/sympy/sympy/issues/20961) Complete Singular Value Decomposition
 - [#20990](https://github.com/sympy/sympy/issues/20990) Domain Matrix convert_to function unable to convert from QQ to RR 
+
 ## The Project
 
 ### Problem and Motivation
@@ -110,15 +111,18 @@ The algorithm is given by
 ![Bareiss Algo](./images/Bareiss_algo.png)
 
 #### Sparse Fraction Free Algorithm[2][3]
+
 The algorithm is a fraction-free Gaussian elimination for Sparse Matrices. It is essentially modified Bareiss's algorithm for sparse matrices.
 
 ![SFF_1](./images/SFF_1.png)
 ![SFF_2](./images/SFF_2.png) 
 
 #### Dense v/s Sparse Representation
+
 Some of the matrix algorithms scale very poorly for large matrices, with time complexity ~ O(n^3). There is a way to speed up the calculation if we know the matrix is sparse i.e., most of the entries are 0. There is no fixed criteria for a matrix to be classified as sparse, but usually when the number of non-zero entries is ~ O(m + n), where m is the number of columns and n = the number of rows.
 
 #### Jordan Normal Form
+
 A matrix T can be decomposed as J = P^-1 T P, where P is an invertible matrix and J is a block diagonal matrix.
 
 ![JCF_1](./images/JCF_1.png)
@@ -127,20 +131,23 @@ The general algorithm for getting this decomposition of a matrix is given by
 
 ![JCF_2](./images/JCF_2.png)
 
-
 #### Matrix exponential
+
 We can calculate the matrix exponential in many different ways. One of the ways to do so is using the Jordan Normal Form.
 
 Suppose that for a matrix X, X = P J P^-1, J is the Jordan Form of X.
 ![Mat_exp](./images/Mat_exp.png)
 
 ## Timeline
+
 I can easily give 7-8 hours to work on Sympy everyday throughout the summer. I will be free throughout May - August. I'll also continue to contribute throughout the month of April as I have several ideas for new PRs and some pending PRs I want to improve and hopefully get merged.
 
 ### Community Bonding
+
 I will use this time to learn more about Sympy's DomainMatrix and Domain classes and also try and figure out which all functions in the `Matrix` module could benefit from using `DomainMatrix`.
 
 ### Week 1,2,3 (June 7 - June 27)
+
 I will implement the following
 - `DomainMatrix.__getitem__` and some other important functions like `DomainMatrix.diag()`, `DomainMatrix.upper_triangular()`, `DomainMatrix.lower_triangular()`
   `DomainMatrix.transpose()`.
@@ -148,25 +155,31 @@ I will implement the following
 - Figure out and implement a criteria for assigning Sparse or Dense representation to a Matrix
 
 ### Week 4,5,6 (June 28 - July 18)
+
 - Bareiss Fraction Free algorithm
 - Sparse Fraction Free algorithm
 
 ### Week 7,8, 9 (July 19 - August 8)
+
 - Implement Jordan Normal form for DomainMatrix class
 - Improve Matrix exponential using Jordan Normal form of DomainMatrix class
 
 ### Week 10 (August 9 - August 15)
+
 - Improve the Documentation for `DomainMatrix` class,` DDM` class, and `Domains` 
 - Buffer week 
 
 ## References 
+
 - [FRACTION-FREE METHODS FOR DETERMINANTS, Deanna Richelle Leggett][1]
 - [Sparse Fraction Free Algorithm pull request][2]
 - [Fraction free Gaussian elimination for Sparse Matrices][3]
 - Undergraduate texts in mathematics) Sheldon Axler - Linear Algebra Done Right-Springer (1997) p183-187
 - [https://math.stackexchange.com/questions/2322755/jordan-form-step-by-step-general-algorithm][4]
+- [https://en.wikipedia.org/wiki/Matrix_exponential][5]
 
 [1]: https://aquila.usm.edu/cgi/viewcontent.cgi?article=1001&context=masters_theses
 [2]: https://github.com/sympy/sympy/pull/9133
 [3]: https://www.eecis.udel.edu/~saunders/papers/sffge/it5.ps
 [4]: https://math.stackexchange.com/questions/2322755/jordan-form-step-by-step-general-algorithm
+[5]: https://en.wikipedia.org/wiki/Matrix_exponential
