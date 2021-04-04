@@ -128,7 +128,6 @@ A matrix T can be decomposed as J = P^-1 T P, where P is an invertible matrix an
 ![JCF_1](./images/JCF_1.png)
 
 The general algorithm for getting this decomposition of a matrix is given by
-
 ![JCF_2](./images/JCF_2.png)
 
 #### Matrix exponential
