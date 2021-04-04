@@ -165,8 +165,6 @@ I will implement the following
 - Improve Matrix exponential using Jordan Normal form of DomainMatrix class
 
 ### Week 10 (August 9 - August 15)
-
-- Improve the Documentation for `DomainMatrix` class,` DDM` class, and `Domains` 
 - Buffer week 
 
 ## References 
