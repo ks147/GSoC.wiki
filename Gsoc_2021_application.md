@@ -175,9 +175,11 @@ I will implement the following
 - Undergraduate texts in mathematics) Sheldon Axler - Linear Algebra Done Right-Springer (1997) p183-187
 - [https://math.stackexchange.com/questions/2322755/jordan-form-step-by-step-general-algorithm][4]
 - [https://en.wikipedia.org/wiki/Matrix_exponential][5]
+- [https://en.wikipedia.org/wiki/Sparse_matrix][6]
 
 [1]: https://aquila.usm.edu/cgi/viewcontent.cgi?article=1001&context=masters_theses
 [2]: https://github.com/sympy/sympy/pull/9133
 [3]: https://www.eecis.udel.edu/~saunders/papers/sffge/it5.ps
 [4]: https://math.stackexchange.com/questions/2322755/jordan-form-step-by-step-general-algorithm
 [5]: https://en.wikipedia.org/wiki/Matrix_exponential
+[6]: https://en.wikipedia.org/wiki/Sparse_matrix
