@@ -105,8 +105,7 @@ List of things I intend to implement/improve
 #### Bareiss Algorithm[1]
 Given a matrix of integers, we wish to compute the determinant using a method
 that does not introduce fractions. This fraction-free algorithm makes perfect sense for a symbolic math library where we usually want to avoid working with floats. Fraction-free algorithms like Bareiss ensure that any divisions that occur during computation are exact.
-
-The algorithm is given by
+The algorithm is given by 
 
 ![Bareiss Algo](./images/Bareiss_algo.png)
 
@@ -119,7 +118,9 @@ The algorithm is a fraction-free Gaussian elimination for Sparse Matrices. It is
 
 #### Dense v/s Sparse Representation
 
-Some of the matrix algorithms scale very poorly for large matrices, with time complexity ~ O(n^3). There is a way to speed up the calculation if we know the matrix is sparse i.e., most of the entries are 0. There is no fixed criteria for a matrix to be classified as sparse, but usually when the number of non-zero entries is ~ O(m + n), where m is the number of columns and n = the number of rows.
+Some of the matrix algorithms scale very poorly for large matrices, with time complexity ~ O(n^3). There is a way to speed up the calculation if we know the matrix is sparse i.e., most of the entries are 0. There is no fixed criteria for a matrix to be classified as sparse, but usually when the number of non-zero entries is ~ O(m + n), where m is the number of columns and n = the number of rows. The number of zero-valued elements divided by the total number of elements (e.g., m * n for an m × n matrix) is sometimes referred to as the sparsity of the matrix. The compressed sparse row format  (CSR, CRS or Yale format) for storing matrices classifies matrix as sparse only if the # of non-zero entries (NNZ) < (m*(n - 1)  - 1)/2.
+
+
 
 #### Jordan Normal Form
 
@@ -155,8 +156,8 @@ I will implement the following
 
 ### Week 4,5,6 (June 28 - July 18)
 
-- Bareiss Fraction Free algorithm
-- Sparse Fraction Free algorithm
+- Implement Bareiss Fraction Free algorithm for Domain Matrix class
+- Implement Sparse Fraction Free algorithm for Domain Matrix class and Matrix module
 
 ### Week 7,8, 9 (July 19 - August 8)
 
