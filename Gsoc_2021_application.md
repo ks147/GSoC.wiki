@@ -105,9 +105,10 @@ List of things I intend to implement/improve
 #### Bareiss Algorithm[1]
 Given a matrix of integers, we wish to compute the determinant using a method
 that does not introduce fractions. This fraction-free algorithm makes perfect sense for a symbolic math library where we usually want to avoid working with floats. Fraction-free algorithms like Bareiss ensure that any divisions that occur during computation are exact.
-The algorithm is given by 
+The algorithm is given by Figure 1. labelled Bareiss Algorithm.
 
-![Bareiss Algo](./images/Bareiss_algo.png)
+![Bareiss Algorithm](./images/Bareiss_algo.png)
+
 
 #### Sparse Fraction Free Algorithm[2][3]
 
@@ -115,6 +116,8 @@ The algorithm is a fraction-free Gaussian elimination for Sparse Matrices. It is
 
 ![SFF_1](./images/SFF_1.png)
 ![SFF_2](./images/SFF_2.png) 
+
+I will be working on completing the following [PR](https://github.com/sympy/sympy/pull/9133) on this algorithm
 
 #### Dense v/s Sparse Representation
 
